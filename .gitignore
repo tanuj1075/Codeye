@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.venv/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+*.local
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+*.key
+*.pem
+
+# Local Databases & Runtime Evidence
+storage/.jwt_secret
+storage/codeeye.db
+storage/codeeye.db-*
+storage/test_codeeye.db*
+storage/uploads/*
+storage/reports/*
+storage/evidence/*
+!storage/uploads/.gitkeep
+!storage/reports/.gitkeep
+!storage/evidence/.gitkeep
+*.db
+*.sqlite3
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

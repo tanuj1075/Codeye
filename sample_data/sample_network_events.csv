@@ -1,0 +1,4 @@
+timestamp,event_type,source,application,src_ip,dst_ip,port,protocol,result,severity,description
+2026-12-21T18:10:00Z,NET_OUTBOUND,sample_network.csv,PulseAudio Relay Service,10.42.8.119,185.220.101.47,443,HTTPS,FLAGGED,HIGH,Unlisted external HTTPS connection from unsigned binary
+2026-12-21T18:12:30Z,AUTH_FAILURE,sample_network.csv,VaultSync Daemon,10.42.8.114,,,TCP,DENIED,MEDIUM,Repeated keychain token access denied
+2026-12-21T18:15:00Z,NET_OUTBOUND,sample_network.csv,Kestrel Telemetry Agent,10.42.8.120,api.kestrelsec.io,443,HTTPS,ALLOWED,INFO,Expected baseline telemetry check-in

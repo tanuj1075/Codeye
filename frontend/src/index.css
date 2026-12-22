@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    background-color: #0B0E0D;
+    color: #F3F5EF;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  * {
+    border-color: #29332C;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B0E0D;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #29332C;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3A473E;
+  }
+}
+
+.tech-grid {
+  background-image: radial-gradient(#29332C 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-fingerprint-slow {
+  animation: spin-slow 48s linear infinite;
+}

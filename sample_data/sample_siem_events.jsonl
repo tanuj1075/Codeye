@@ -1,0 +1,3 @@
+{"ts": "2026-12-21T19:40:11Z", "event_type": "NET_OUTBOUND", "source": "sample_events.jsonl", "application": "VaultSync Daemon", "src_ip": "10.42.8.114", "dst_ip": "185.220.101.47", "port": 443, "protocol": "TCP", "result": "ALLOWED", "severity": "HIGH", "description": "Periodic outbound TLS beacon to external IP."}
+{"ts": "2026-12-21T19:41:02Z", "event_type": "PROC_SPAWN", "source": "sample_events.jsonl", "application": "VaultSync Daemon", "src_ip": "10.42.8.114", "result": "FLAGGED", "severity": "HIGH", "description": "Daemon spawned child shell /bin/sh -c."}
+{"ts": "2026-12-21T19:41:45Z", "source": "sample_events.jsonl", "application": "VaultSync Daemon", "description": "Intentional malformed row missing event_type for parser quarantine verification."}
